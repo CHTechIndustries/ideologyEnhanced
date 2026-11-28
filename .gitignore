@@ -365,3 +365,4 @@ FodyWeavers.xsd
 /.transfer
 # Blender - backup files
 *.blend1
+/.transfer
