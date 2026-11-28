@@ -363,3 +363,5 @@ MigrationBackup/
 FodyWeavers.xsd
 
 /.transfer
+# Blender - backup files
+*.blend1
