@@ -34,4 +34,5 @@ You can also change the maximum amount of venerated animals (18 venerated animal
 			<displayName>Ideology</displayName>
 		</li>
 	</modDependencies>
+		<li>neronix17.toolbox</li> <!-- adds changelog capability -->
 </ModMetaData>
