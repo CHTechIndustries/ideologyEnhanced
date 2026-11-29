@@ -37,5 +37,6 @@ You can also change the maximum amount of venerated animals (18 venerated animal
 	<loadAfter>
 		<li>chtech.core</li> <!-- contains some miscelaneus patches, makes tweaksgalore default to better setup -->
 		<li>neronix17.toolbox</li> <!-- adds changelog capability -->
+		<li>sarg.alphamemes</li>
 	</loadAfter>
 </ModMetaData>
