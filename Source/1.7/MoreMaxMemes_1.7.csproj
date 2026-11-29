@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{AD0B0378-D9C8-4DFA-9767-0ACE26AF5794}</ProjectGuid>
+    <ProjectGuid>{022A2883-2BDC-43C9-9A55-A94A62CE4194}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>MoreMaxMemes</RootNamespace>
