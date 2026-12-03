@@ -7,7 +7,6 @@
 		<!-- non version-specific -->
 		<li>/</li>
 		<li>Common</li>
-		<li IfModActive="neronix17.toolbox">Common/Mods/TabulaRasa</li>
 	</v1.3>
 	<v1.4>
 		<!-- version specific -->
@@ -16,7 +15,6 @@
 		<!-- non version-specific -->
 		<li>/</li>
 		<li>Common</li>
-		<li IfModActive="neronix17.toolbox">Common/Mods/TabulaRasa</li>
 		
 	</v1.4>
 	<v1.5>
@@ -26,7 +24,6 @@
 		<!-- non version-specific -->
 		<li>/</li>
 		<li>Common</li>
-		<li IfModActive="neronix17.toolbox">Common/Mods/TabulaRasa</li>
 	</v1.5>
 	<v1.6>
 		<!-- version specific -->
@@ -35,15 +32,13 @@
 		<!-- non version-specific -->
 		<li>/</li>
 		<li>Common</li>
-		<li IfModActive="neronix17.toolbox">Common/Mods/TabulaRasa</li>
 	</v1.6>
 	<v1.7>
 		<!-- version specific -->
-		<li>1.6</li>
+		<li>1.7</li>
 		
 		<!-- non version-specific -->
 		<li>/</li>
 		<li>Common</li>
-		<li IfModActive="neronix17.toolbox">Common/Mods/TabulaRasa</li>
 	</v1.7>
 </loadFolders>
