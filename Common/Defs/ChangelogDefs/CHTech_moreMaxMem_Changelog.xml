@@ -53,7 +53,7 @@ notes:
 			</li>
 		</links>
 	</TabulaRasa.UpdateDef>
-		<TabulaRasa.UpdateDef>
+	<TabulaRasa.UpdateDef>
 		<defName>moreMaxMemes_20250711</defName>
 		<date>2025/07/11</date>
 		<banner />
@@ -72,6 +72,29 @@ notes:
 			<li>
 				<linkLabel>GitHub</linkLabel>
 				<linkUrl>https://github.com/CTH999/More-Max-Memes/releases/tag/1.6</linkUrl>
+				<linkTex>TabulaRasa/UI/GitHub</linkTex>
+			</li>
+		</links>
+	</TabulaRasa.UpdateDef>
+	<TabulaRasa.UpdateDef>
+		<defName>moreMaxMemes_20261025</defName>
+		<date>2026/10/25</date>
+		<banner />
+		<contentList>
+			<li>
+				<header>Update</header>
+				<text>Port to rimworld 1.7</text>
+			</li>
+		</contentList>
+		<links>
+			<li>
+				<linkLabel>Steam Workshop</linkLabel>
+				<linkUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3342995195</linkUrl>
+				<linkTex>TabulaRasa/UI/Steam</linkTex>
+			</li>
+			<li>
+				<linkLabel>GitHub</linkLabel>
+				<linkUrl>https://github.com/CTH999/More-Max-Memes/releases/tag/v2.0.0</linkUrl>
 				<linkTex>TabulaRasa/UI/GitHub</linkTex>
 			</li>
 		</links>
