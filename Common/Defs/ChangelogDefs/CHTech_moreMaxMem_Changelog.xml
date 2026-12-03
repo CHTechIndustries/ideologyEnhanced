@@ -145,7 +145,7 @@ notes:
 			</li>
 		</links>
 	</TabulaRasa.UpdateDef>
-		<TabulaRasa.UpdateDef>
+	<TabulaRasa.UpdateDef>
 		<defName>moreMaxMemes_20261203_2</defName>
 		<date>2026/12/03</date>
 		<banner />
@@ -168,5 +168,4 @@ notes:
 			</li>
 		</links>
 	</TabulaRasa.UpdateDef>
-	
 </Defs>
