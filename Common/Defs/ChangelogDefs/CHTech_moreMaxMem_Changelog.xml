@@ -122,5 +122,51 @@ notes:
 			</li>
 		</links>
 	</TabulaRasa.UpdateDef>
+	<TabulaRasa.UpdateDef>
+		<defName>moreMaxMemes_20261203_1</defName>
+		<date>2026/12/03</date>
+		<banner />
+		<contentList>
+			<li>
+				<header>Prepare</header>
+				<text>Prepare and aid in primary polishing</text>
+			</li>
+		</contentList>
+		<links>
+			<li>
+				<linkLabel>Steam Workshop</linkLabel>
+				<linkUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3342995195</linkUrl>
+				<linkTex>TabulaRasa/UI/Steam</linkTex>
+			</li>
+			<li>
+				<linkLabel>GitHub</linkLabel>
+				<linkUrl>https://github.com/CTH999/More-Max-Memes/releases/tag/v3.1.1</linkUrl>
+				<linkTex>TabulaRasa/UI/GitHub</linkTex>
+			</li>
+		</links>
+	</TabulaRasa.UpdateDef>
+		<TabulaRasa.UpdateDef>
+		<defName>moreMaxMemes_20261203_2</defName>
+		<date>2026/12/03</date>
+		<banner />
+		<contentList>
+			<li>
+				<header>Details</header>
+				<text>Edit minute details, add changelog</text>
+			</li>
+		</contentList>
+		<links>
+			<li>
+				<linkLabel>Steam Workshop</linkLabel>
+				<linkUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3342995195</linkUrl>
+				<linkTex>TabulaRasa/UI/Steam</linkTex>
+			</li>
+			<li>
+				<linkLabel>GitHub</linkLabel>
+				<linkUrl>https://github.com/CTH999/More-Max-Memes/releases/tag/v3.1.2</linkUrl>
+				<linkTex>TabulaRasa/UI/GitHub</linkTex>
+			</li>
+		</links>
+	</TabulaRasa.UpdateDef>
 	
 </Defs>
